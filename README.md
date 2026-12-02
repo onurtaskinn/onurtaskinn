@@ -14,7 +14,7 @@ at UAM in Madrid.
 
 - **[Capter](https://capter.ai)** — Subtitles for video and audio in 102 languages: upload a
   file, choose the languages, fix the result in a browser editor and export it in five formats.
-- **[koma](https://koma.onurtaskin.com)** — Reads Turkish folk music scores and plays them with
+- **[Turnam](https://turnam.onurtaskin.com)** — Reads Turkish folk music scores and plays them with
   their komas, the microtones a piano doesn't have, on piano or bağlama, with a ready library of
   folk songs.
 - **[Hermo](https://hermo.onurtaskin.com)** — An AI assistant in Microsoft Teams: one app for
